@@ -12,8 +12,8 @@ jobs:
       - uses: gradle/actions/setup-gradle@v4
         with:
           gradle-version: '7.6'
-      - run: unzip rubymod-1.16.5.zip && cd rubymod && gradle build
+      - run: unzip mining3x3-1.16.5.zip && cd mining3x3 && gradle build
       - uses: actions/upload-artifact@v4
         with:
-          name: rubymod
-          path: rubymod/build/libs/*.jar
+          name: mining3x3
+          path: mining3x3/build/libs/*.jar
